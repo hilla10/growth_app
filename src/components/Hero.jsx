@@ -6,7 +6,7 @@ import { Element } from 'react-scroll';
 const Hero = () => {
   return (
     <Element name='home'>
-      <section className='mt-10'>
+      <section className='mt-30 '>
         <div className='container bg-[url(./assets/images/hero-bg.png)] h-[550px] bg-no-repeat bg-center bg-contain'>
           <div className='w-[70%]'>
             <h1 className='text-[2.5rem] md:text-5xl font-[600] mxa-w-[668px] leading-[1.3]'>

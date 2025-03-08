@@ -19,11 +19,17 @@ const Navbar = () => {
   }, []);
 
   return (
-    <nav className='py-6'>
+    <nav className='py-3 fixed top-0 left-0 w-full bg-white shadow-md border-b border-b-blue-600'>
       <div className='container flex justify-between items-center '>
-        <a href='#home'>
+        <Link
+          to='home'
+          smooth={true}
+          duration={500}
+          offset={-130}
+          className='cursor-pointer
+        '>
           <img src={logo} alt='logo' className='max-w-[100%]' />
-        </a>
+        </Link>
 
         <ul
           className={`md:flex items-center justify-center gap-8 md:static fixed top-0  md:pt-0 px-6 md:px-0 pt-18 w-62 md:w-auto shadow-sm h-full md:shadow-none transition-all duration-500 ease-in  ${
@@ -34,6 +40,7 @@ const Navbar = () => {
               to='home'
               smooth={true}
               duration={500}
+              offset={-130}
               className='font-[600] text-[20px] md:text-[17px] text-gray-900 hover:text-blue-600 transition-all duration-500 cursor-pointer'
               onClick={() => setOpenNav(false)}>
               Home
@@ -44,6 +51,7 @@ const Navbar = () => {
               to='works'
               smooth={true}
               duration={500}
+              offset={-70}
               className='font-[600] text-[20px] md:text-[17px] text-gray-900 hover:text-blue-600 transition-all duration-500 cursor-pointer'
               onClick={() => setOpenNav(false)}>
               Works
@@ -54,6 +62,7 @@ const Navbar = () => {
               to='testimonials'
               smooth={true}
               duration={500}
+              offset={-70}
               className='font-[600] text-[20px] md:text-[17px] text-gray-900 hover:text-blue-600 transition-all duration-500 cursor-pointer'
               onClick={() => setOpenNav(false)}>
               Testimonials
@@ -64,6 +73,7 @@ const Navbar = () => {
               to='pricing'
               smooth={true}
               duration={500}
+              offset={-70}
               className='font-[600] text-[20px] md:text-[17px] text-gray-900 hover:text-blue-600 transition-all duration-500 cursor-pointer'
               onClick={() => setOpenNav(false)}>
               Pricing
